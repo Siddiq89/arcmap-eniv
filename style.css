@@ -299,3 +299,5 @@ table.glossaire td[lang="ar"], table.glossaire th[lang="ar"] { font-family: "IBM
   .meter .bar { width: 60px; }
   .topbar .wrap { gap: 12px; }
 }
+footer .confid { flex-basis: 100%; font-size: .76rem; }
+footer .visites { font-variant-numeric: tabular-nums; }
