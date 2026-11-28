@@ -696,8 +696,56 @@
   window.addEventListener("langue", function () {
     var y = window.scrollY; appliquerLangue(); route(); window.scrollTo(0, y);
   });
+  /* ---------------- Journal des visites (IP) et compteur ----------------
+   * Une visite = une session de navigateur. Le site demande l'adresse IP publique du visiteur
+   * à un service gratuit (geojs.io, sinon ipify.org), puis l'envoie au même script Google que le
+   * livre d'observations (window.LIVRE_URL), qui l'ajoute à l'onglet « Visites » de la feuille de
+   * l'enseignant et renvoie le nombre total de visites, affiché en pied de page. */
+  var nbVisites = null;
+  function afficherVisites() {
+    var el = document.getElementById("compteur-visites");
+    if (!el || nbVisites == null) return;
+    el.textContent = T("pied.visites", Number(nbVisites).toLocaleString(window.LANGUE === "ar" ? "ar-DZ" : "fr-FR"));
+    el.hidden = false;
+  }
+  function delai(promesse, ms) {
+    return Promise.race([promesse, new Promise(function (_, non) { setTimeout(function () { non("délai"); }, ms); })]);
+  }
+  function infosIP() {
+    return delai(fetch("https://get.geojs.io/v1/ip/geo.json").then(function (r) { return r.json(); }), 4000)
+      .then(function (d) { return { ip: d.ip || "", pays: d.country || "", ville: d.city || "" }; })
+      .catch(function () {
+        return delai(fetch("https://api.ipify.org?format=json").then(function (r) { return r.json(); }), 4000)
+          .then(function (d) { return { ip: d.ip || "", pays: "", ville: "" }; })
+          .catch(function () { return { ip: "", pays: "", ville: "" }; });
+      });
+  }
+  function journalVisite() {
+    var url = window.LIVRE_URL;
+    if (!url || !window.fetch || location.protocol === "file:") return;
+    var dejaVu = false;
+    try { dejaVu = sessionStorage.getItem("sig-eniv-visite") === "1"; } catch (e) { /* stockage indisponible */ }
+    var appel = dejaVu ? Promise.resolve(null) : infosIP();
+    appel.then(function (info) {
+      var q = new URLSearchParams({ action: info ? "visite" : "compteur" });
+      if (info) {
+        q.append("ip", info.ip); q.append("pays", info.pays); q.append("ville", info.ville);
+        q.append("page", (location.hash || "#accueil").slice(0, 120));
+        q.append("langue", window.LANGUE || "fr");
+        q.append("navigateur", (navigator.userAgent || "").slice(0, 200));
+        q.append("referent", (document.referrer || "").slice(0, 200));
+      }
+      return fetch(url + (url.indexOf("?") < 0 ? "?" : "&") + q.toString()).then(function (r) { return r.json(); });
+    }).then(function (d) {
+      if (!dejaVu) { try { sessionStorage.setItem("sig-eniv-visite", "1"); } catch (e) { /* rien */ } }
+      if (d && typeof d.visites === "number") { nbVisites = d.visites; afficherVisites(); }
+    }).catch(function () { /* script pas encore mis à jour ou hors ligne : pas de compteur */ });
+  }
+  window.addEventListener("langue", afficherVisites);
+
   if (window.habillerPage) window.habillerPage();
   choisirParcours(lire(CLE_PARCOURS, "arcmap"));
   appliquerLangue();
   route();
+  journalVisite();
 })();
