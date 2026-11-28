@@ -995,7 +995,103 @@ window.FICHIERS = [
     "lecon": "t8-l2",
     "fichier": "fichiers/scripts_python.zip",
     "titre": "Tous les scripts Python du parcours",
-    "taille": "17 Ko",
-    "description": "py_01 à py_10 et environnement_eniv.yml."
+    "taille": "21 Ko",
+    "description": "py_01 à py_11 et environnement_eniv.yml."
+  },
+  {
+    "niveau": "n11",
+    "lecon": "n11-l1",
+    "fichier": "fichiers/zone_tlemcen.kml",
+    "titre": "Zone d'étude Tlemcen (KML)",
+    "taille": "1 Ko",
+    "description": "Contour de la zone à charger dans SAS Planet ou dans le Copernicus Browser (WGS 84)."
+  },
+  {
+    "niveau": "n11",
+    "lecon": "n11-l3",
+    "fichier": "fichiers/zone_tlemcen.geojson",
+    "titre": "Zone d'étude Tlemcen (GeoJSON)",
+    "taille": "1 Ko",
+    "description": "Même contour au format GeoJSON, à importer dans le Copernicus Browser."
+  },
+  {
+    "niveau": "n11",
+    "lecon": "n11-l4",
+    "fichier": "fichiers/py_11_copernicus.py",
+    "titre": "Script py_11 : Sentinel-2 depuis Copernicus",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : recherche dans le catalogue, téléchargement avec votre compte, composite 4 bandes découpé en UTM 30N et NDVI."
+  },
+  {
+    "niveau": "p12",
+    "lecon": "p12-l1",
+    "fichier": "fichiers/zone_tlemcen.kml",
+    "titre": "Zone d'étude Tlemcen (KML)",
+    "taille": "1 Ko",
+    "description": "Contour de la zone à charger dans SAS Planet ou dans le Copernicus Browser (WGS 84)."
+  },
+  {
+    "niveau": "p12",
+    "lecon": "p12-l3",
+    "fichier": "fichiers/zone_tlemcen.geojson",
+    "titre": "Zone d'étude Tlemcen (GeoJSON)",
+    "taille": "1 Ko",
+    "description": "Même contour au format GeoJSON, à importer dans le Copernicus Browser."
+  },
+  {
+    "niveau": "p12",
+    "lecon": "p12-l4",
+    "fichier": "fichiers/py_11_copernicus.py",
+    "titre": "Script py_11 : Sentinel-2 depuis Copernicus",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : recherche dans le catalogue, téléchargement avec votre compte, composite 4 bandes découpé en UTM 30N et NDVI."
+  },
+  {
+    "niveau": "q13",
+    "lecon": "q13-l1",
+    "fichier": "fichiers/zone_tlemcen.kml",
+    "titre": "Zone d'étude Tlemcen (KML)",
+    "taille": "1 Ko",
+    "description": "Contour de la zone à charger dans SAS Planet ou dans le Copernicus Browser (WGS 84)."
+  },
+  {
+    "niveau": "q13",
+    "lecon": "q13-l3",
+    "fichier": "fichiers/zone_tlemcen.geojson",
+    "titre": "Zone d'étude Tlemcen (GeoJSON)",
+    "taille": "1 Ko",
+    "description": "Même contour au format GeoJSON, à importer dans le Copernicus Browser."
+  },
+  {
+    "niveau": "q13",
+    "lecon": "q13-l4",
+    "fichier": "fichiers/py_11_copernicus.py",
+    "titre": "Script py_11 : Sentinel-2 depuis Copernicus",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : recherche dans le catalogue, téléchargement avec votre compte, composite 4 bandes découpé en UTM 30N et NDVI."
+  },
+  {
+    "niveau": "t9",
+    "lecon": "t9-l1",
+    "fichier": "fichiers/zone_tlemcen.kml",
+    "titre": "Zone d'étude Tlemcen (KML)",
+    "taille": "1 Ko",
+    "description": "Contour de la zone à charger dans SAS Planet ou dans le Copernicus Browser (WGS 84)."
+  },
+  {
+    "niveau": "t9",
+    "lecon": "t9-l3",
+    "fichier": "fichiers/zone_tlemcen.geojson",
+    "titre": "Zone d'étude Tlemcen (GeoJSON)",
+    "taille": "1 Ko",
+    "description": "Même contour au format GeoJSON, à importer dans le Copernicus Browser."
+  },
+  {
+    "niveau": "t9",
+    "lecon": "t9-l4",
+    "fichier": "fichiers/py_11_copernicus.py",
+    "titre": "Script py_11 : Sentinel-2 depuis Copernicus",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : recherche dans le catalogue, téléchargement avec votre compte, composite 4 bandes découpé en UTM 30N et NDVI."
   }
 ];

@@ -1146,5 +1146,85 @@ window.VIDEOS = [
     "url": "https://www.youtube.com/watch?v=cRSUbrb6OK4",
     "duree": "38:05",
     "description": "Chaîne YouTube : Dr Nour Negm. Vidéo en arabe."
+  },
+  {
+    "niveau": "n11",
+    "lecon": "n11-l1",
+    "titre": "Télécharger des images satellite HD avec SAS Planet",
+    "url": "https://www.youtube.com/watch?v=9ED0ui7lMKw",
+    "duree": "",
+    "description": "Chaîne YouTube : DAHA Service Technique."
+  },
+  {
+    "niveau": "n11",
+    "lecon": "n11-l1",
+    "titre": "تحميل صور جوية عالية الدقة ومرجعة جغرافيا باستخدام SAS Planet",
+    "url": "https://www.youtube.com/watch?v=y__w6xJuJmo",
+    "duree": "",
+    "description": "Chaîne YouTube : GIS 4 Everyone. Vidéo en arabe."
+  },
+  {
+    "niveau": "p12",
+    "lecon": "p12-l1",
+    "titre": "Télécharger des images satellite HD avec SAS Planet",
+    "url": "https://www.youtube.com/watch?v=9ED0ui7lMKw",
+    "duree": "",
+    "description": "Chaîne YouTube : DAHA Service Technique."
+  },
+  {
+    "niveau": "p12",
+    "lecon": "p12-l1",
+    "titre": "تحميل صور جوية عالية الدقة ومرجعة جغرافيا باستخدام SAS Planet",
+    "url": "https://www.youtube.com/watch?v=y__w6xJuJmo",
+    "duree": "",
+    "description": "Chaîne YouTube : GIS 4 Everyone. Vidéo en arabe."
+  },
+  {
+    "niveau": "q13",
+    "lecon": "q13-l1",
+    "titre": "Télécharger des images satellite HD avec SAS Planet",
+    "url": "https://www.youtube.com/watch?v=9ED0ui7lMKw",
+    "duree": "",
+    "description": "Chaîne YouTube : DAHA Service Technique."
+  },
+  {
+    "niveau": "q13",
+    "lecon": "q13-l1",
+    "titre": "تحميل صور جوية عالية الدقة ومرجعة جغرافيا باستخدام SAS Planet",
+    "url": "https://www.youtube.com/watch?v=y__w6xJuJmo",
+    "duree": "",
+    "description": "Chaîne YouTube : GIS 4 Everyone. Vidéo en arabe."
+  },
+  {
+    "niveau": "t9",
+    "lecon": "t9-l1",
+    "titre": "Télécharger des images satellite HD avec SAS Planet",
+    "url": "https://www.youtube.com/watch?v=9ED0ui7lMKw",
+    "duree": "",
+    "description": "Chaîne YouTube : DAHA Service Technique."
+  },
+  {
+    "niveau": "t9",
+    "lecon": "t9-l1",
+    "titre": "تحميل صور جوية عالية الدقة ومرجعة جغرافيا باستخدام SAS Planet",
+    "url": "https://www.youtube.com/watch?v=y__w6xJuJmo",
+    "duree": "",
+    "description": "Chaîne YouTube : GIS 4 Everyone. Vidéo en arabe."
+  },
+  {
+    "niveau": "p12",
+    "lecon": "p12-l2",
+    "titre": "تنزيل الصور الجوية باستخدام Sas Planet (دورة ArcGIS Pro)",
+    "url": "https://www.youtube.com/watch?v=NEGeYBS8hes",
+    "duree": "",
+    "description": "Chaîne YouTube : Gis - Mahmoud No3many. Vidéo en arabe."
+  },
+  {
+    "niveau": "n11",
+    "lecon": "n11-l1",
+    "titre": "كيفية تحميل صورة جوية عالية الجودة باستخدام SASPlanet",
+    "url": "https://www.youtube.com/watch?v=YRsCcAPCFdM",
+    "duree": "",
+    "description": "Chaîne YouTube : SAM TECH. Vidéo en arabe."
   }
 ];

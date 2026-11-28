@@ -1,0 +1,11 @@
+{
+  "type": "FeatureCollection",
+  "name": "zone_tlemcen",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "nom": "Zone d'etude Tlemcen (SIG ENIV)", "systeme": "WGS 84 (EPSG:4326)" },
+      "geometry": { "type": "Polygon", "coordinates": [[[-1.45, 34.80], [-1.20, 34.80], [-1.20, 34.95], [-1.45, 34.95], [-1.45, 34.80]]] }
+    }
+  ]
+}
