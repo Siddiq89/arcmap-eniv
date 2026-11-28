@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Zone d'etude Tlemcen (SIG ENIV)</name>
+    <Placemark>
+      <name>zone_tlemcen</name>
+      <Style><LineStyle><color>ff0000ff</color><width>2</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>
+        -1.45,34.80,0 -1.20,34.80,0 -1.20,34.95,0 -1.45,34.95,0 -1.45,34.80,0
+      </coordinates></LinearRing></outerBoundaryIs></Polygon>
+    </Placemark>
+  </Document>
+</kml>
