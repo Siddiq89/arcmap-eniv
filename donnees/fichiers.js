@@ -996,7 +996,7 @@ window.FICHIERS = [
     "fichier": "fichiers/scripts_python.zip",
     "titre": "Tous les scripts Python du parcours",
     "taille": "21 Ko",
-    "description": "py_01 à py_11 et environnement_eniv.yml."
+    "description": "py_01 à py_12 et environnement_eniv.yml."
   },
   {
     "niveau": "n11",
@@ -1093,5 +1093,165 @@ window.FICHIERS = [
     "titre": "Script py_11 : Sentinel-2 depuis Copernicus",
     "taille": "9 Ko",
     "description": "Python 3 (environnement eniv) : recherche dans le catalogue, téléchargement avec votre compte, composite 4 bandes découpé en UTM 30N et NDVI."
+  },
+  {
+    "niveau": "n12",
+    "lecon": "n12-l1",
+    "fichier": "fichiers/TP_GeoImage.zip",
+    "titre": "Données du niveau GeoImage : radar Sentinel-1 et série NDVI",
+    "taille": "11 Mo",
+    "description": "Données FICTIVES (oued Tamda, UTM 30N, 20 m) : 2 images de type Sentinel-1 VV/VH avant et après une crue, NDVI d'été 2019-2025 (7 bandes) et le script py_12. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "n12",
+    "lecon": "n12-l1",
+    "fichier": "fichiers/TP_Teledetection.zip",
+    "titre": "Images Sentinel-2 fictives 2024 et 2025",
+    "taille": "5,8 Mo",
+    "description": "Images de type Sentinel-2 (6 bandes, 20 m) utilisées pour les indices spectraux."
+  },
+  {
+    "niveau": "n12",
+    "lecon": "n12-l5",
+    "fichier": "fichiers/py_12_chaine_teledetection.py",
+    "titre": "Script py_12 : chaîne complète de télédétection",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : 11 indices, carte de crue radar (filtre de Lee, seuil), tendance et anomalie NDVI 2019-2025, gain/perte, rapport CSV."
+  },
+  {
+    "niveau": "p13",
+    "lecon": "p13-l1",
+    "fichier": "fichiers/TP_GeoImage.zip",
+    "titre": "Données du niveau GeoImage : radar Sentinel-1 et série NDVI",
+    "taille": "11 Mo",
+    "description": "Données FICTIVES (oued Tamda, UTM 30N, 20 m) : 2 images de type Sentinel-1 VV/VH avant et après une crue, NDVI d'été 2019-2025 (7 bandes) et le script py_12. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "p13",
+    "lecon": "p13-l1",
+    "fichier": "fichiers/TP_Teledetection.zip",
+    "titre": "Images Sentinel-2 fictives 2024 et 2025",
+    "taille": "5,8 Mo",
+    "description": "Images de type Sentinel-2 (6 bandes, 20 m) utilisées pour les indices spectraux."
+  },
+  {
+    "niveau": "p13",
+    "lecon": "p13-l5",
+    "fichier": "fichiers/py_12_chaine_teledetection.py",
+    "titre": "Script py_12 : chaîne complète de télédétection",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : 11 indices, carte de crue radar (filtre de Lee, seuil), tendance et anomalie NDVI 2019-2025, gain/perte, rapport CSV."
+  },
+  {
+    "niveau": "q14",
+    "lecon": "q14-l1",
+    "fichier": "fichiers/TP_GeoImage.zip",
+    "titre": "Données du niveau GeoImage : radar Sentinel-1 et série NDVI",
+    "taille": "11 Mo",
+    "description": "Données FICTIVES (oued Tamda, UTM 30N, 20 m) : 2 images de type Sentinel-1 VV/VH avant et après une crue, NDVI d'été 2019-2025 (7 bandes) et le script py_12. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "q14",
+    "lecon": "q14-l1",
+    "fichier": "fichiers/TP_Teledetection.zip",
+    "titre": "Images Sentinel-2 fictives 2024 et 2025",
+    "taille": "5,8 Mo",
+    "description": "Images de type Sentinel-2 (6 bandes, 20 m) utilisées pour les indices spectraux."
+  },
+  {
+    "niveau": "q14",
+    "lecon": "q14-l5",
+    "fichier": "fichiers/py_12_chaine_teledetection.py",
+    "titre": "Script py_12 : chaîne complète de télédétection",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : 11 indices, carte de crue radar (filtre de Lee, seuil), tendance et anomalie NDVI 2019-2025, gain/perte, rapport CSV."
+  },
+  {
+    "niveau": "t10",
+    "lecon": "t10-l1",
+    "fichier": "fichiers/TP_GeoImage.zip",
+    "titre": "Données du niveau GeoImage : radar Sentinel-1 et série NDVI",
+    "taille": "11 Mo",
+    "description": "Données FICTIVES (oued Tamda, UTM 30N, 20 m) : 2 images de type Sentinel-1 VV/VH avant et après une crue, NDVI d'été 2019-2025 (7 bandes) et le script py_12. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "t10",
+    "lecon": "t10-l1",
+    "fichier": "fichiers/TP_Teledetection.zip",
+    "titre": "Images Sentinel-2 fictives 2024 et 2025",
+    "taille": "5,8 Mo",
+    "description": "Images de type Sentinel-2 (6 bandes, 20 m) utilisées pour les indices spectraux."
+  },
+  {
+    "niveau": "t10",
+    "lecon": "t10-l5",
+    "fichier": "fichiers/py_12_chaine_teledetection.py",
+    "titre": "Script py_12 : chaîne complète de télédétection",
+    "taille": "9 Ko",
+    "description": "Python 3 (environnement eniv) : 11 indices, carte de crue radar (filtre de Lee, seuil), tendance et anomalie NDVI 2019-2025, gain/perte, rapport CSV."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
+  },
+  {
+    "niveau": "t11",
+    "lecon": "t11-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "t11",
+    "lecon": "t11-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
   }
 ];

@@ -1226,5 +1226,85 @@ window.VIDEOS = [
     "url": "https://www.youtube.com/watch?v=YRsCcAPCFdM",
     "duree": "",
     "description": "Chaîne YouTube : SAM TECH. Vidéo en arabe."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l2",
+    "titre": "Délimitation des bassins versants et classement automatique des cours d'eau",
+    "url": "https://www.youtube.com/watch?v=0Qy-GFJHTMY",
+    "duree": "",
+    "description": "Chaîne YouTube : Home Made School."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l3",
+    "titre": "ArcMap : délimitation du bassin versant et de son exutoire",
+    "url": "https://www.youtube.com/watch?v=C4ZGOpYAwxY",
+    "duree": "",
+    "description": "Chaîne YouTube : Geokamiss."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l3",
+    "titre": "Bassin versant avec ArcGIS : MNT, paramètres, surface et périmètre",
+    "url": "https://www.youtube.com/watch?v=hr3lw5QvlCs",
+    "duree": "",
+    "description": "Chaîne YouTube : Yam_Hydro_Tech."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l3",
+    "titre": "Délimiter les bassins versants et les exutoires (en arabe)",
+    "url": "https://www.youtube.com/watch?v=fwMTTk8sSHQ",
+    "duree": "",
+    "description": "Chaîne YouTube : GIS HU. Vidéo en arabe."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l2",
+    "titre": "Délimitation des bassins versants et classement automatique des cours d'eau",
+    "url": "https://www.youtube.com/watch?v=0Qy-GFJHTMY",
+    "duree": "",
+    "description": "Chaîne YouTube : Home Made School."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l3",
+    "titre": "Délimiter un bassin versant sous ArcGIS",
+    "url": "https://www.youtube.com/watch?v=-Kdl_MqZack",
+    "duree": "",
+    "description": "Chaîne YouTube : Badreddine ENNASSIRI."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l3",
+    "titre": "Bassin versant avec ArcGIS : MNT, paramètres, surface et périmètre",
+    "url": "https://www.youtube.com/watch?v=hr3lw5QvlCs",
+    "duree": "",
+    "description": "Chaîne YouTube : Yam_Hydro_Tech."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l2",
+    "titre": "Carte du bassin versant et du réseau hydrographique sous QGIS",
+    "url": "https://www.youtube.com/watch?v=DUpowf7FMkE",
+    "duree": "",
+    "description": "Chaîne YouTube : GeoTechDev."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l3",
+    "titre": "Délimiter un bassin versant sur QGIS (hydrologie et ligne de crête)",
+    "url": "https://www.youtube.com/watch?v=x-kNeV4ALjQ",
+    "duree": "",
+    "description": "Chaîne YouTube : GéoApplications."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l3",
+    "titre": "Délimitation de bassin versant avec QGIS et SAGA",
+    "url": "https://www.youtube.com/watch?v=6K3KkHtHs5Q",
+    "duree": "",
+    "description": "Chaîne YouTube : Dr Sig."
   }
 ];
