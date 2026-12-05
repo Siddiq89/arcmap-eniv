@@ -1189,5 +1189,69 @@ window.FICHIERS = [
     "titre": "Script py_12 : chaîne complète de télédétection",
     "taille": "9 Ko",
     "description": "Python 3 (environnement eniv) : 11 indices, carte de crue radar (filtre de Lee, seuil), tendance et anomalie NDVI 2019-2025, gain/perte, rapport CSV."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "n13",
+    "lecon": "n13-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "p14",
+    "lecon": "p14-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "q15",
+    "lecon": "q15-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
+  },
+  {
+    "niveau": "t11",
+    "lecon": "t11-l1",
+    "fichier": "fichiers/TP_Remchi.zip",
+    "titre": "Données du TP : bassin versant de Remchi",
+    "taille": "1,1 Mo",
+    "description": "MNT RÉEL Copernicus GLO-30 (30 m, UTM 30N) autour de Remchi, exutoire et centre-ville (shapefiles), pluies maximales journalières 1981-2024 (série fictive), coefficients de ruissellement, classeur de calcul Excel et script py_13. À décompresser dans C:\\ENIV."
+  },
+  {
+    "niveau": "t11",
+    "lecon": "t11-l6",
+    "fichier": "fichiers/py_13_bassin_remchi.py",
+    "titre": "Script py_13 : corrigé de l'étude du bassin de Remchi",
+    "taille": "16 Ko",
+    "description": "Python 3 (environnement eniv) : comblement, D8, accumulation, bassin, Gravelius, courbe hypsométrique, Strahler, temps de concentration, Gumbel, débits de crue, hydrogramme, rapport CSV et figures."
   }
 ];
